@@ -1,6 +1,6 @@
 # CLT.COM
 
-Plataforma de vagas com **Spring Boot + MySQL** (API) e **React + Vite** (interface inspirada na tela do Figma).
+Plataforma de vagas com **Spring Boot + MySQL** (API) e **React + Vite** 
 
 ```
 clt-com/
